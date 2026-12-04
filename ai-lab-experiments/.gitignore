@@ -1,0 +1,12 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Created when you run the experiments
+graphs/
+generated_technical_content/
+
+.DS_Store
+Thumbs.db

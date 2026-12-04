@@ -1,0 +1,43 @@
+----- RETAIL SALES DATASET -----
+         Date Product     Category Region  Units_Sold  Unit_Price  Revenue
+0  2026-01-05  Laptop  Electronics  North           3       52000   156000
+1  2026-01-18   Chair    Furniture   East           6        3500    21000
+2  2026-02-10   Phone  Electronics   West          10       18000   180000
+3  2026-02-25    Desk    Furniture  South           5        7200    36000
+4  2026-03-04  Laptop  Electronics  South           4       52000   208000
+5  2026-03-17   Chair    Furniture   West           5        3500    17500
+6  2026-04-09   Phone  Electronics   East          11       18000   198000
+7  2026-04-23    Desk    Furniture  North           7        7200    50400
+8  2026-05-06  Laptop  Electronics  North           5       52000   260000
+9  2026-05-19   Chair    Furniture   East           9        3500    31500
+10 2026-06-10   Phone  Electronics   West          13       18000   234000
+11 2026-06-26    Desk    Furniture  South           9        7200    64800
+
+Total Units Sold: 87
+Total Revenue: Rs. 1457200
+
+----- MONTHLY REVENUE -----
+Date
+2026-01    177000
+2026-02    216000
+2026-03    225500
+2026-04    248400
+2026-05    291500
+2026-06    298800
+Name: Revenue, dtype: int64
+
+----- CATEGORY-WISE REVENUE -----
+Category
+Electronics    1236000
+Furniture       221200
+Name: Revenue, dtype: int64
+
+----- REGION-WISE REVENUE -----
+Region
+East     250500
+North    466400
+South    308800
+West     431500
+Name: Revenue, dtype: int64
+
+Data Visualization Completed Successfully!
